@@ -21,7 +21,7 @@ https://itch.io/user/settings/api-keys
 ![Знімок_20250211_093323](https://github.com/user-attachments/assets/259287af-20c8-477e-946c-fb88845bf880)
 ![Знімок_20250516_050850](https://github.com/user-attachments/assets/d076be5a-5655-4a99-9db6-0d39d86a847f)
 
-Start the pro version installer in your terminal and paste the itch.io key in the window
+Run the pro version installer in your terminal and paste the itch.io key in the window
 
 ```
 wget -qO- "https://raw.githubusercontent.com/bakustarver/rpgmakermlinux-cicpoffs/refs/heads/main/proversion/proversion_install.sh" | bash 
