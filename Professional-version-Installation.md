@@ -8,7 +8,7 @@ After payment, you can simply download the program.
 
 # Downloading by using itch io key
 
-If you want to automate updates and simplify new updated, follow these instructions
+If you want to automate updates and simplify installation, follow these instructions
 
 ### Get your itch io api key
 
