@@ -6,7 +6,7 @@ After payment, you can simply download the program.
 
 
 
-# Downloading by using itch io key (Pro)
+# Downloading by using itch io key
 
 If you want to automate updates and simplify installation, follow these instructions
 
