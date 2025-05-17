@@ -4,7 +4,13 @@ After payment, you can simply download the program.
 
 
 
-## Updating through the command line
+## Report about new update (Pro)
 
-If you want to update the program via the command line, you need a itch.io token
+If you want to automate updates and simplify installation, follow these instructions
 
+# Get your itch io api key
+
+
+Follow the links and copy your key
+
+https://itch.io/user/settings/api-keys
