@@ -28,8 +28,26 @@ wget -qO- "https://raw.githubusercontent.com/bakustarver/rpgmakermlinux-cicpoffs
 ```
 
 
-
 ![Знімок_20250516_055508](https://github.com/user-attachments/assets/70962007-99a5-4b87-bf76-ac12b062180a)
 
 After clicking Ok - the pro version will be installed.
+
+
+## Manual Setup Instructions
+
+1. **Save your API key to the config file:**
+   ```bash
+   echo "YOURKEY" > "$HOME/.config/itchiokey.txt"
+   ```
+
+2. **Run a full update:**
+   ```bash
+   rpgmaker-linux --fullupdate
+   ```
+
+
+
+
 If you have purchased the program and added a key, you will be able to update automatically to the new version.
+
+
